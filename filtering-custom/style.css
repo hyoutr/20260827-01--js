@@ -1,0 +1,79 @@
+@charset "utf-8";
+* {
+  box-sizing: border-box;
+}
+body {
+  background: #b6cfb9;
+}
+#wrapper {
+  width: 1000px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+
+h1 {
+  margin: 50px 0;
+  color:  #f8f6e9;
+  font-size: 5em;
+  font-weight: bold;
+}
+
+button {
+  font-size: 1em;
+  margin-right: 10px;
+  display: block;
+  color:#eee1ad;
+  padding: 10px 25px;
+  background: #74979e;
+  border-radius: 20px;
+  border: none;
+  display: inline-block;
+  cursor: pointer;
+}
+#buttons button:last-child {
+  margin-right: 0;
+}
+button:focus {
+  outline: none;
+}
+button:hover,
+button.current {
+  color:#f8f6e9;
+  background: #47555a;
+}
+
+
+#list {
+  padding-top: 50px;
+  padding-left: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  list-style: none;
+}
+img {
+  width: 150px;
+  height: 150px;
+  object-fit: contain;
+}
+#list li {
+  width: 150px;
+  height: 150px;
+}
+
+#list li.MainCourses{
+  background: #db9178;
+}
+
+#list li.Desserts{
+  background: #877462;
+}
+
+#list li.Side {
+  background: #e9c89b;
+}
+
+#list li.Drinks{
+  background: #eeadb6;
+}
